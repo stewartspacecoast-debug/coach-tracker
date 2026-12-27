@@ -3,7 +3,7 @@
 <head>
   <meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
-<title>Coach · Mass Block 1</title>
+<title>Coach · Training Tracker</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -104,16 +104,18 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:va
 .once{display:flex;gap:8px;align-items:center;font-size:14px;margin:8px 0;min-height:40px}
 .once input{width:22px;height:22px}
 
+.blocks .segb{font-size:13px;line-height:1.2;padding:6px 8px;min-height:46px}
+
 </style>
 </head>
 <body>
-<header><div class="t">Coach <span>· Mass Block 1</span></div><div class="pill" id="saved">Saved</div></header>
+<header><div class="t">Coach <span>· Winter Arc · Block 2</span></div><div class="pill" id="saved">Saved</div></header>
 <main id="app"><div id="view"></div></main>
 <div class="timer" id="timer"></div>
 <nav id="nav"></nav>
 <div class="sheet-wrap" id="sheet"></div>
 <noscript><p style="padding:16px">This app needs JavaScript.</p></noscript>
-<script>window.__CONTENT__ = {"nutrition":[{"heading":"Targets","caption":"","blocks":[{"t":"text","v":"Starting estimates for a lean gain of about 0.25–0.5% of body weight per week (about +0.5 to +1.0 lb). These are not measured intakes. Adjust from the weekly scale average, not from a single morning weight."},{"t":"table","columns":["","kcal","Protein","Carbs","Fat"],"rows":[["Training days (5)","3,050","195 g","410 g","70 g"],["Rest days (2)","2,800","195 g","350 g","70 g"],["Weekly average","~2,980","195 g","~395 g","70 g"]]},{"t":"table","columns":["Step","Estimated result"],"rows":[["Body weight","195 lb (88.5 kg)"],["Lean mass at 20–22% fat","152–156 lb (69.0–70.8 kg)"],["BMR, Katch-McArdle (370 + 21.6 × lean kg)","1,860–1,900 kcal"],["TDEE at activity 1.40–1.50","2,600–2,850 kcal, mid ~2,730"],["Mifflin-St Jeor BMR, cross-check","~1,760 kcal"],["Surplus for +0.25–0.5%/week","+250 to +500 kcal/day, using a rough 3,500 kcal per pound"],["Protein","1 g per pound = 195 g (180–210 is fine)"],["Fat","70 g (about 20–25% of calories)"],["Carbs","The remainder: 410 g training, 350 g rest"]]}]},{"heading":"The shake","caption":"Mutant Mass, Triple Chocolate, mixed with water. Confirm against the bag; formulas can change.","blocks":[{"t":"table","columns":["","1 scoop, estimated","2 scoops, estimated","4 scoops, 1 serving"],"rows":[["Calories","275","550","1,100"],["Protein","14 g","28 g","56 g"],["Carbs","48 g","96 g","192 g"],["Sugar","4.5 g","9 g","18 g"],["Fiber","2 g","4 g","8 g"],["Fat","3 g","6 g","12 g"],["Saturated fat","1.5 g","3 g","6 g"],["Sodium","145 mg","290 mg","580 mg"],["Potassium","210 mg","420 mg","840 mg"],["Weight","70 g","140 g","280 g"]]},{"t":"text","v":"The manufacturer lists 1 serving as 4 scoops, with 1,100 calories, 56 g protein, 192 g carbohydrate, and 12 g fat, mixed with water (mutantnation.com, accessed Nov 26, 2026). A Triple Chocolate label transcribed by Elite Supplements lists the same serving as 4 scoops (280 g) and adds 18 g sugar, 8 g fiber, 6 g saturated fat, 580 mg sodium, and 840 mg potassium. The 1-scoop and 2-scoop columns are this serving divided evenly, not a separate label."},{"t":"text","v":"Four scoops is one official serving, not a double dose. The 18 g of sugar is moderate for a gainer. The issue is the 1,100 calories and 192 g of mostly processed carbs in one sitting, which is about a third of a 3,050-calorie training day."}]},{"heading":"Estimated current intake","caption":"Training days, as you described them. Dinner is assumed. Drinks, oils, and cafeteria sauces are not included, so the true total may be higher.","blocks":[{"t":"table","columns":["Item","Calories, estimated","Protein, estimated"],"rows":[["Shake, 4 scoops with water","1,100, from the label","56 g, from the label"],["Breakfast: 4 large eggs","288–312","~25 g"],["Breakfast: 1 cup fruit","80–130","~1 g"],["Breakfast: yogurt, amount not given, assumed ¾–1 cup","100–200","6–23 g, depends on type"],["Lunch: 1 cup fruit","80–130","~1 g"],["Lunch: 1.5 palms meat, about 6 oz cooked","280–450","42–53 g"],["Lunch: 1 palm starch, treated as ½–1 cup cooked","100–205","2–4 g"],["Dinner, assumed similar meat and starch, no fruit counted","380–655","44–57 g"],["Day total, estimated range","2,400–3,200, mid ~2,700–2,800","175–220 g, mid ~200 g"]]},{"t":"text","v":"Food numbers are estimated from USDA FoodData Central reference values: a large egg is about 72 kcal and 6.3 g protein; roasted skinless chicken breast is about 165 kcal and 31 g protein per 100 g, so 6 oz cooked is about 280 kcal and 53 g protein; 1 cup cooked white rice is about 205 kcal. Fatty cafeteria cuts and cooking fat push the meat number up. Yogurt was not specified, so that row is a range from regular to Greek. Your midpoint looks close to the estimated maintenance of ~2,730 kcal, which is why the surplus starts small. Rest-day intake was not described; if the 4-scoop shake stays in on rest days, totals would be similar."}]},{"heading":"What to change","caption":"","blocks":[{"t":"text","v":"Keep your foods. Change the timing of the shake, add one snack, and use palm and fist cues at the cafeteria."},{"t":"table","columns":["Meal","Do this","Estimated"],"rows":[["5 AM, optional","You can keep training fasted. If sessions feel flat, sip EAAs, 20–25 g of carbs, or 1 scoop of Mutant Mass (about 275 kcal) during the workout.","0–275 kcal"],["Post-workout, training days","2 scoops with water, not 4. Save the other 2 scoops for late morning or afternoon. Same 1,100 kcal, easier on the stomach. Keep mixing with water.","550 kcal, 28 g protein, then 550 later"],["Breakfast","Keep 4 eggs and 1 cup fruit. Prefer about 1 cup plain Greek yogurt if you are not already using it.","Eggs ~288 kcal, 25 g protein"],["Lunch, cafeteria","Keep 1.5 palms of meat, or 2 if the cut is lean. Use 1 fist of starch (about 1 cup cooked rice, potato, or pasta). Keep the fruit. Add 1–2 fists of vegetables if they are there. Skip fried food and go easy on gravy and cheese.","1.5 palms lean meat ~280 kcal, 53 g protein"],["Dinner, assumed","Same pattern: 1.5–2 palms of meat, 1 fist of starch, 2 fists of vegetables. Keep the meat base you like.","Similar to lunch without the fruit"],["Snack, add this","Afternoon or evening: 1 cup Greek yogurt or cottage cheese, about 150–200 kcal and 20–28 g protein.","150–200 kcal"],["Rest days","Same meals and snack, but 2–3 scoops of Mutant Mass, not 4. Two scoops plus your usual meals lands short of 2,800 (estimated), so use 3 scoops, or 2 scoops plus an extra fist of starch.","Target 2,800 kcal"]]},{"t":"table","columns":["Cue","Treated as","Notes"],"rows":[["1 palm of cooked meat","About 4 oz (115 g)","The size and thickness of your palm, no fingers. An estimate for your hand."],["Your 1.5 palms","About 6 oz (170 g)","What you already take at lunch. Lean chicken at this size is about 280 kcal and 53 g protein."],["2 palms, lean cut","About 8 oz (225 g)","Use this when the meat is very lean and you need more protein."],["1 palm of starch, your words","About ½–1 cup cooked","A wide range. Use the fist cue below to make it consistent."],["1 fist of cooked starch","About 1 cup of rice, pasta, or potato","The usual carb cue, and the high end of your current palm."],["1 fist of vegetables","About 1 cup cooked, or a large handful raw","Add these at lunch and dinner when you can."]]}]},{"heading":"Adjust from the scale","caption":"","blocks":[{"t":"table","columns":["If, for 2 weeks","Then"],"rows":[["Weekly average body weight rises about 0.5–1.0 lb (0.25–0.5%)","Hold the target. This is the lean-gain band."],["Weekly average is under +0.5 lb (under 0.25%)","Add 150–200 kcal from carbs: 1 scoop of Mutant Mass, or an extra fist of starch or fruit."],["Weekly average is over +1.5 lb (over 0.75%), or waist jumps","Cut 150–200 kcal: drop 1 scoop, or drop a starch portion. Waist at the navel is the tie-breaker if the scale jumps from water."]]},{"t":"text","v":"Use the morning body-weight average and the waist measurement already on the Check-in tab. Do not change the plan from one weigh-in."}]},{"heading":"Hydration & fiber notes","caption":"","blocks":[{"t":"bullets","items":["Stay hydrated through the day, especially after 5 AM sessions. Include potassium-rich foods such as banana, potato, yogurt, oranges, spinach, and beans, and keep taking magnesium consistently.","Aim for 25–35 g of fiber from fruit, vegetables, beans, and oats; four scoops of the gainer contribute 8 g. Prefer leaner meats and limit fried food, butter, and fatty cuts.","Coordinate specific health and lab questions directly with Coach in private chat."]},{"t":"links","items":[{"title":"MUTANT MASS official product page","site":"mutantnation.com","href":"https://mutantnation.com/products/mutant-mass-15-lbs"},{"title":"Triple Chocolate nutrition facts, 4 scoops (280 g)","site":"elitesupplements.co.uk","href":"https://www.elitesupplements.co.uk/products/mutant-mass-280g-triple-chocolate"},{"title":"The Amazon listing you sent","site":"amazon.com","href":"https://www.amazon.com/dp/B000ZEQBFY"},{"title":"USDA FoodData Central","site":"fdc.nal.usda.gov","href":"https://fdc.nal.usda.gov/"}]}]}],"program":[{"heading":"","caption":"","blocks":[{"t":"metrics","items":[{"value":"5","label":"Sessions"},{"value":"~60 min","label":"Each"},{"value":"6 weeks","label":"5 hard, 1 deload"}]}]},{"heading":"The week","caption":"","blocks":[{"t":"table","columns":["","Session"],"rows":[["Mon","Upper"],["Tue","Lower"],["Wed","Push / Delts"],["Thu","Pull / Arms"],["Fri","Legs / Quads"],["Sat","Rest, or a 20–25 min incline walk"],["Sun","Rest, or a 20–25 min incline walk"]]},{"t":"text","v":"This block replaces BEEF MODE V3. Delts, arms, and quads are trained twice a week; back and traps are trained twice a week with direct shrugs. Week 1 is for finding working weights at 3 RIR. Do not treat the old squat PR of 295 × 1 or the deadlift PR of 455 × 1 as training loads. Week 6 is a deload on the same days, with about half the sets."}]},{"heading":"","caption":"","blocks":[{"t":"callout","lead":"When to stop","v":"Stop a movement that causes sharp pain and tell Coach, including any flare in the left shoulder. Overhead press stays in unless you report a problem. Deload early if a lift stalls for 2 sessions, joints ache, or sleep falls apart. Judge effort by RIR, not by heart rate or how out of breath you feel. No heavy singles; keep the hardest sets at 5 or more reps."}]},{"heading":"Volume and progression","caption":"","blocks":[{"t":"table","columns":["Week","Target RIR"],"rows":[["1","3, calibration"],["2","2–3"],["3","2"],["4","1–2"],["5","Compounds ~1 RIR (floor); isolation 0–1"],["6 deload","3–4"]]},{"t":"table","columns":["Muscle","W1–W2","W3–W5","W6"],"rows":[["Side delts","10","10–12","5"],["Front delts (OHP)","7","7","4"],["Rear delts","4","4–6","2"],["External rotation","2","2","1"],["Biceps","10","10–12","6"],["Triceps","11","11–12","6"],["Quads","17","17–19","10"],["Hamstrings","9","9","6"],["Upper back / lats","10","10","6"],["Traps (direct)","6","6–8","4"],["Chest","6","6","4"],["Glutes (hip thrust)","2","2","1"],["Erectors (back ext.)","3","3","2"],["Calves","6","6","4"]]},{"t":"text","v":"Figures are direct working sets. Rows and presses also load the arms and rear delts. Use the higher W3–W5 numbers only if top sets are still climbing, and stay at or under 22 working sets in a session. Monday, Wednesday, and Thursday start at 22 sets, so added sets belong on Tuesday or Friday. In week 5, heavy compounds (hack, OHP, RDL, presses, rows, and pulldowns) stay at about 1 RIR; isolation can go to 0–1."},{"t":"steps","items":[{"title":"Auto progression (Train tab)","detail":"Every set at the top of the rep range: add weight (+5 lb most upper work, +10 lb plate-loaded and lower, +2.5 lb for laterals, rear delts and external rotation). Inside the range: same weight, +1 rep per set. Under the bottom of the range: repeat the weight once, then drop 5% (10% on lower body) if it happens twice in a row. Averaging 2 or more reps closer to failure than the week’s target, two sessions in a row: drop 5%. In week 5, do not take hack, OHP, RDL, presses, or rows below about 1 RIR; isolation can go to 0–1. Week 6 holds last week’s weight. Suggestions are pre-filled in grey; type over them any time."},{"title":"Adding sets","detail":"Add 1 set to one priority movement (a curl, a triceps extension, laterals, or a quad lift) only if top sets climbed in the two weeks before, and only in weeks 3–4. Monday, Wednesday, and Thursday are already at 22 working sets, so add the set on Tuesday or Friday. Use Add set on the Train tab. Do not add sets if sleep, joints, or pumps are off."},{"title":"Deload","detail":"Week 6 is planned: same sessions, about half the sets, 3–4 RIR, no grinding. Deload earlier if a lift stalls for 2 sessions, joints ache, or sleep tanks."}]}]},{"heading":"Recovery","caption":"","blocks":[{"t":"bullets","items":["Sleep target is 7–8 hours; improving from 6–7 hours is the highest-leverage recovery upgrade.","Walk on an incline 2–3 times a week for 20–25 minutes on rest days or after a session for cardiovascular health.","Training fasted at 5 AM is fine. If sessions feel flat, sip EAAs or a carb drink during the workout.","Judge set effort by RIR (reps in reserve), not by heart rate or breathing.","Stay hydrated and keep electrolytes (potassium and magnesium) consistent.","Keep heaviest compound work controlled at 5 or more reps so connective tissue keeps pace with strength.","The meal plan is on the Nutrition tab. Private health and lab notes stay in Coach chat."]}]},{"heading":"Supplements","caption":"","blocks":[{"t":"table","columns":["Supplement","Amount","Note"],"rows":[["CoQ10","As currently taken","General antioxidant support; little direct evidence for muscle growth"],["NAC","As currently taken","Antioxidant; not a hypertrophy supplement"],["Fish oil","As currently taken","May support lipids and joints; not a size supplement"],["Magnesium glycinate","Daily","Take consistently for sleep and recovery"],["Zinc","As currently taken","Enough is enough; more is not better"],["Creatine","10 g daily","Best-supported supplement here for strength and size"]]}]}]};</script>
+<script>window.__CONTENT__ = {"nutrition":[{"heading":"Targets","caption":"","blocks":[{"t":"text","v":"Starting estimates for a lean gain of about 0.25–0.5% of body weight per week (about +0.5 to +1.0 lb). These are not measured intakes. Adjust from the weekly scale average, not from a single morning weight."},{"t":"table","columns":["","kcal","Protein","Carbs","Fat"],"rows":[["Training days (5)","3,050","195 g","410 g","70 g"],["Rest days (2)","2,800","195 g","350 g","70 g"],["Weekly average","~2,980","195 g","~395 g","70 g"]]},{"t":"table","columns":["Step","Estimated result"],"rows":[["Body weight","195 lb (88.5 kg)"],["Lean mass at 20–22% fat","152–156 lb (69.0–70.8 kg)"],["BMR, Katch-McArdle (370 + 21.6 × lean kg)","1,860–1,900 kcal"],["TDEE at activity 1.40–1.50","2,600–2,850 kcal, mid ~2,730"],["Mifflin-St Jeor BMR, cross-check","~1,760 kcal"],["Surplus for +0.25–0.5%/week","+250 to +500 kcal/day, using a rough 3,500 kcal per pound"],["Protein","1 g per pound = 195 g (180–210 is fine)"],["Fat","70 g (about 20–25% of calories)"],["Carbs","The remainder: 410 g training, 350 g rest"]]}]},{"heading":"The shake","caption":"Mutant Mass, Triple Chocolate, mixed with water. Confirm against the bag; formulas can change.","blocks":[{"t":"table","columns":["","1 scoop, estimated","2 scoops, estimated","4 scoops, 1 serving"],"rows":[["Calories","275","550","1,100"],["Protein","14 g","28 g","56 g"],["Carbs","48 g","96 g","192 g"],["Sugar","4.5 g","9 g","18 g"],["Fiber","2 g","4 g","8 g"],["Fat","3 g","6 g","12 g"],["Saturated fat","1.5 g","3 g","6 g"],["Sodium","145 mg","290 mg","580 mg"],["Potassium","210 mg","420 mg","840 mg"],["Weight","70 g","140 g","280 g"]]},{"t":"text","v":"The manufacturer lists 1 serving as 4 scoops, with 1,100 calories, 56 g protein, 192 g carbohydrate, and 12 g fat, mixed with water (mutantnation.com, accessed Nov 26, 2026). A Triple Chocolate label transcribed by Elite Supplements lists the same serving as 4 scoops (280 g) and adds 18 g sugar, 8 g fiber, 6 g saturated fat, 580 mg sodium, and 840 mg potassium. The 1-scoop and 2-scoop columns are this serving divided evenly, not a separate label."},{"t":"text","v":"Four scoops is one official serving, not a double dose. The 18 g of sugar is moderate for a gainer. The issue is the 1,100 calories and 192 g of mostly processed carbs in one sitting, which is about a third of a 3,050-calorie training day."}]},{"heading":"Estimated current intake","caption":"Training days, as you described them. Dinner is assumed. Drinks, oils, and cafeteria sauces are not included, so the true total may be higher.","blocks":[{"t":"table","columns":["Item","Calories, estimated","Protein, estimated"],"rows":[["Shake, 4 scoops with water","1,100, from the label","56 g, from the label"],["Breakfast: 4 large eggs","288–312","~25 g"],["Breakfast: 1 cup fruit","80–130","~1 g"],["Breakfast: yogurt, amount not given, assumed ¾–1 cup","100–200","6–23 g, depends on type"],["Lunch: 1 cup fruit","80–130","~1 g"],["Lunch: 1.5 palms meat, about 6 oz cooked","280–450","42–53 g"],["Lunch: 1 palm starch, treated as ½–1 cup cooked","100–205","2–4 g"],["Dinner, assumed similar meat and starch, no fruit counted","380–655","44–57 g"],["Day total, estimated range","2,400–3,200, mid ~2,700–2,800","175–220 g, mid ~200 g"]]},{"t":"text","v":"Food numbers are estimated from USDA FoodData Central reference values: a large egg is about 72 kcal and 6.3 g protein; roasted skinless chicken breast is about 165 kcal and 31 g protein per 100 g, so 6 oz cooked is about 280 kcal and 53 g protein; 1 cup cooked white rice is about 205 kcal. Fatty cafeteria cuts and cooking fat push the meat number up. Yogurt was not specified, so that row is a range from regular to Greek. Your midpoint looks close to the estimated maintenance of ~2,730 kcal, which is why the surplus starts small. Rest-day intake was not described; if the 4-scoop shake stays in on rest days, totals would be similar."}]},{"heading":"What to change","caption":"","blocks":[{"t":"text","v":"Keep your foods. Change the timing of the shake, add one snack, and use palm and fist cues at the cafeteria."},{"t":"table","columns":["Meal","Do this","Estimated"],"rows":[["5 AM, optional","You can keep training fasted. If sessions feel flat, sip EAAs, 20–25 g of carbs, or 1 scoop of Mutant Mass (about 275 kcal) during the workout.","0–275 kcal"],["Post-workout, training days","2 scoops with water, not 4. Save the other 2 scoops for late morning or afternoon. Same 1,100 kcal, easier on the stomach. Keep mixing with water.","550 kcal, 28 g protein, then 550 later"],["Breakfast","Keep 4 eggs and 1 cup fruit. Prefer about 1 cup plain Greek yogurt if you are not already using it.","Eggs ~288 kcal, 25 g protein"],["Lunch, cafeteria","Keep 1.5 palms of meat, or 2 if the cut is lean. Use 1 fist of starch (about 1 cup cooked rice, potato, or pasta). Keep the fruit. Add 1–2 fists of vegetables if they are there. Skip fried food and go easy on gravy and cheese.","1.5 palms lean meat ~280 kcal, 53 g protein"],["Dinner, assumed","Same pattern: 1.5–2 palms of meat, 1 fist of starch, 2 fists of vegetables. Keep the meat base you like.","Similar to lunch without the fruit"],["Snack, add this","Afternoon or evening: 1 cup Greek yogurt or cottage cheese, about 150–200 kcal and 20–28 g protein.","150–200 kcal"],["Rest days","Same meals and snack, but 2–3 scoops of Mutant Mass, not 4. Two scoops plus your usual meals lands short of 2,800 (estimated), so use 3 scoops, or 2 scoops plus an extra fist of starch.","Target 2,800 kcal"]]},{"t":"table","columns":["Cue","Treated as","Notes"],"rows":[["1 palm of cooked meat","About 4 oz (115 g)","The size and thickness of your palm, no fingers. An estimate for your hand."],["Your 1.5 palms","About 6 oz (170 g)","What you already take at lunch. Lean chicken at this size is about 280 kcal and 53 g protein."],["2 palms, lean cut","About 8 oz (225 g)","Use this when the meat is very lean and you need more protein."],["1 palm of starch, your words","About ½–1 cup cooked","A wide range. Use the fist cue below to make it consistent."],["1 fist of cooked starch","About 1 cup of rice, pasta, or potato","The usual carb cue, and the high end of your current palm."],["1 fist of vegetables","About 1 cup cooked, or a large handful raw","Add these at lunch and dinner when you can."]]}]},{"heading":"Adjust from the scale","caption":"","blocks":[{"t":"table","columns":["If, for 2 weeks","Then"],"rows":[["Weekly average body weight rises about 0.5–1.0 lb (0.25–0.5%)","Hold the target. This is the lean-gain band."],["Weekly average is under +0.5 lb (under 0.25%)","Add 150–200 kcal from carbs: 1 scoop of Mutant Mass, or an extra fist of starch or fruit."],["Weekly average is over +1.5 lb (over 0.75%), or waist jumps","Cut 150–200 kcal: drop 1 scoop, or drop a starch portion. Waist at the navel is the tie-breaker if the scale jumps from water."]]},{"t":"text","v":"Use the morning body-weight average and the waist measurement already on the Check-in tab. Do not change the plan from one weigh-in."}]},{"heading":"Hydration & fiber notes","caption":"","blocks":[{"t":"bullets","items":["Stay hydrated through the day, especially after 5 AM sessions. Include potassium-rich foods such as banana, potato, yogurt, oranges, spinach, and beans, and keep taking magnesium consistently.","Aim for 25–35 g of fiber from fruit, vegetables, beans, and oats; four scoops of the gainer contribute 8 g. Prefer leaner meats and limit fried food, butter, and fatty cuts.","Coordinate specific health and lab questions directly with Coach in private chat."]},{"t":"links","items":[{"title":"MUTANT MASS official product page","site":"mutantnation.com","href":"https://mutantnation.com/products/mutant-mass-15-lbs"},{"title":"Triple Chocolate nutrition facts, 4 scoops (280 g)","site":"elitesupplements.co.uk","href":"https://www.elitesupplements.co.uk/products/mutant-mass-280g-triple-chocolate"},{"title":"The Amazon listing you sent","site":"amazon.com","href":"https://www.amazon.com/dp/B000ZEQBFY"},{"title":"USDA FoodData Central","site":"fdc.nal.usda.gov","href":"https://fdc.nal.usda.gov/"}]}]}],"program":[{"heading":"","caption":"","blocks":[{"t":"metrics","items":[{"value":"5","label":"Sessions"},{"value":"~60 min","label":"Each"},{"value":"6 weeks","label":"5 hard, 1 deload"}]}]},{"heading":"The week","caption":"","blocks":[{"t":"table","columns":["","Session"],"rows":[["Mon","Upper"],["Tue","Lower"],["Wed","Push / Delts"],["Thu","Pull / Arms"],["Fri","Legs / Quads"],["Sat","Rest, or a 20–25 min incline walk"],["Sun","Rest, or a 20–25 min incline walk"]]},{"t":"text","v":"This block replaces BEEF MODE V3. Delts, arms, and quads are trained twice a week; back and traps are trained twice a week with direct shrugs. Week 1 is for finding working weights at 3 RIR. Do not treat the old squat PR of 295 × 1 or the deadlift PR of 455 × 1 as training loads. Week 6 is a deload on the same days, with about half the sets."}]},{"heading":"","caption":"","blocks":[{"t":"callout","lead":"When to stop","v":"Stop a movement that causes sharp pain and tell Coach, including any flare in the left shoulder. Overhead press stays in unless you report a problem. Deload early if a lift stalls for 2 sessions, joints ache, or sleep falls apart. Judge effort by RIR, not by heart rate or how out of breath you feel. No heavy singles; keep the hardest sets at 5 or more reps."}]},{"heading":"Volume and progression","caption":"","blocks":[{"t":"table","columns":["Week","Target RIR"],"rows":[["1","3, calibration"],["2","2–3"],["3","2"],["4","1–2"],["5","Compounds ~1 RIR (floor); isolation 0–1"],["6 deload","3–4"]]},{"t":"table","columns":["Muscle","W1–W2","W3–W5","W6"],"rows":[["Side delts","10","10–12","5"],["Front delts (OHP)","7","7","4"],["Rear delts","4","4–6","2"],["External rotation","2","2","1"],["Biceps","10","10–12","6"],["Triceps","11","11–12","6"],["Quads","17","17–19","10"],["Hamstrings","9","9","6"],["Upper back / lats","10","10","6"],["Traps (direct)","6","6–8","4"],["Chest","6","6","4"],["Glutes (hip thrust)","2","2","1"],["Erectors (back ext.)","3","3","2"],["Calves","6","6","4"]]},{"t":"text","v":"Figures are direct working sets. Rows and presses also load the arms and rear delts. Use the higher W3–W5 numbers only if top sets are still climbing, and stay at or under 22 working sets in a session. Monday, Wednesday, and Thursday start at 22 sets, so added sets belong on Tuesday or Friday. In week 5, heavy compounds (hack, OHP, RDL, presses, rows, and pulldowns) stay at about 1 RIR; isolation can go to 0–1."},{"t":"steps","items":[{"title":"Auto progression (Train tab)","detail":"Every set at the top of the rep range: add weight (+5 lb most upper work, +10 lb plate-loaded and lower, +2.5 lb for laterals, rear delts and external rotation). Inside the range: same weight, +1 rep per set. Under the bottom of the range: repeat the weight once, then drop 5% (10% on lower body) if it happens twice in a row. Averaging 2 or more reps closer to failure than the week’s target, two sessions in a row: drop 5%. In week 5, do not take hack, OHP, RDL, presses, or rows below about 1 RIR; isolation can go to 0–1. Week 6 holds last week’s weight. Suggestions are pre-filled in grey; type over them any time."},{"title":"Adding sets","detail":"Add 1 set to one priority movement (a curl, a triceps extension, laterals, or a quad lift) only if top sets climbed in the two weeks before, and only in weeks 3–4. Monday, Wednesday, and Thursday are already at 22 working sets, so add the set on Tuesday or Friday. Use Add set on the Train tab. Do not add sets if sleep, joints, or pumps are off."},{"title":"Deload","detail":"Week 6 is planned: same sessions, about half the sets, 3–4 RIR, no grinding. Deload earlier if a lift stalls for 2 sessions, joints ache, or sleep tanks."}]}]},{"heading":"Recovery","caption":"","blocks":[{"t":"bullets","items":["Sleep target is 7–8 hours; improving from 6–7 hours is the highest-leverage recovery upgrade.","Walk on an incline 2–3 times a week for 20–25 minutes on rest days or after a session for cardiovascular health.","Training fasted at 5 AM is fine. If sessions feel flat, sip EAAs or a carb drink during the workout.","Judge set effort by RIR (reps in reserve), not by heart rate or breathing.","Stay hydrated and keep electrolytes (potassium and magnesium) consistent.","Keep heaviest compound work controlled at 5 or more reps so connective tissue keeps pace with strength.","The meal plan is on the Nutrition tab. Private health and lab notes stay in Coach chat."]}]},{"heading":"Supplements","caption":"","blocks":[{"t":"table","columns":["Supplement","Amount","Note"],"rows":[["CoQ10","As currently taken","General antioxidant support; little direct evidence for muscle growth"],["NAC","As currently taken","Antioxidant; not a hypertrophy supplement"],["Fish oil","As currently taken","May support lipids and joints; not a size supplement"],["Magnesium glycinate","Daily","Take consistently for sleep and recovery"],["Zinc","As currently taken","Enough is enough; more is not better"],["Creatine","10 g daily","Best-supported supplement here for strength and size"]]}]}],"program2":[{"heading":"","caption":"","blocks":[{"t":"metrics","items":[{"value":"5","label":"Sessions"},{"value":"55–60 min","label":"Each"},{"value":"6 weeks","label":"5 hard, 1 deload"}]}]},{"heading":"Winter Arc · Block 2: arms and legs","caption":"","blocks":[{"t":"table","columns":["","Session","Sets"],"rows":[["Mon","Arms priority (stretch) + chest maintenance","18"],["Tue","Legs (quad hypertrophy)","19"],["Wed","Arms priority (mid-range / pump) + back & delts maintenance","22"],["Thu","Legs (posterior + quad volume)","19"],["Fri","Arms priority (heavy / peak) + chest / OHP / back maintenance","21"],["Sat","Rest",""],["Sun","Rest",""]]},{"t":"callout","lead":"Arms first","v":"On Monday, Wednesday and Friday, biceps and triceps are trained first while you are fresh. Chest, back and delts are kept at maintenance so recovery goes to arms and legs. Legs keep full volume on Tuesday and Thursday."},{"t":"bullets","items":["Hypertrophy rep ranges, mostly 8–15. Overhead press stays in on Friday at 8–10.","Lower every rep under control, about 2–3 seconds, and use the stretched position on the lengthened-bias arm movements.","Triceps are about two-thirds of arm size, and the brachialis pushes the arm out wider, so both get direct work alongside the biceps.","Mix cable and machine angles with free weights to spread elbow stress across the week."]}]},{"heading":"","caption":"","blocks":[{"t":"callout","lead":"When to stop","v":"Stop a movement that causes sharp pain, including elbow or shoulder pain, and tell Coach. Overhead press stays in unless you report a problem. Deload early if a lift stalls for 2 sessions, joints ache, or sleep falls apart. Judge effort by reps in reserve (RIR)."}]},{"heading":"Volume and progression","caption":"","blocks":[{"t":"table","columns":["Week","Target RIR"],"rows":[["1","3, calibration"],["2","2"],["3","1"],["4","1"],["5","Arms and isolation 0–1; heavy leg compounds and OHP ~1 (floor)"],["6 deload","3–4"]]},{"t":"table","columns":["Muscle","Direct sets / week","W6 deload"],"rows":[["Triceps","18","9"],["Biceps / brachialis","18","9"],["Quads","18","9"],["Hamstrings","10","5"],["Glutes / posterior","4","2"],["Back","9","5"],["Chest","6","3"],["Side delts","5","3"],["Overhead press (front delts)","3","2"],["Rear delts","2","1"],["Calves","6","3"]]},{"t":"text","v":"Figures are direct working sets with the default exercises. Rows and presses also load the arms. Week 6 uses the same sessions with about half the sets, rounded up."},{"t":"steps","items":[{"title":"Auto progression (Train tab)","detail":"Every set at the top of the rep range: add weight (+5 lb upper body and arms, +10 lb heavy leg compounds, +2.5 lb laterals, rear delts and small single-arm isolations). Inside the range: same weight, +1 rep per set. Under the bottom of the range: repeat the weight once, then drop 5% (10% on lower body) if it happens twice in a row. Averaging 2 or more reps closer to failure than the week’s target, two sessions in a row: drop 5%. Week 6 holds last week’s weight. Suggestions are pre-filled in grey; type over them any time."},{"title":"Weights carry across blocks","detail":"Each exercise keeps one weight history across both blocks. If you logged an exercise in Mass Block 1, its last sets show under the exercise here as a starting point. Auto-progression itself runs within this block, from your Block 2 logs."},{"title":"Swaps (this app)","detail":"Every exercise slot has a Swap button with 2–3 same-muscle alternatives and a custom option. A swapped-in exercise uses its own history and its own +lb step, and nothing carries over from the exercise it replaced. Sets already logged stay saved under the exercise you logged them with."},{"title":"Blocks","detail":"Use the block selector at the top of the Train and Program tabs to switch between Winter Arc · Block 2 and Mass Block 1. Switching never deletes logs; each block keeps its own sessions, swaps and check-ins."},{"title":"Deload","detail":"Week 6 is planned: same sessions, about half the sets, 3–4 RIR, no grinding. Deload earlier if a lift stalls for 2 sessions, joints ache, or sleep tanks."}]}]}]};</script>
 <script>
 (function () {
 'use strict';
@@ -212,6 +214,33 @@ V('calf_seated', 'Seated calf raise', 10, 0.1, false, 90, '60–90 s');
 V('calf_lp', 'Leg press calf raise', 10, 0.1, false, 90, '60–90 s');
 V('calf_sl', 'Single-leg DB calf raise', 5, 0.1, false, 90, '60–90 s', { note: 'Per-dumbbell weight' });
 
+/* ---------- Winter Arc · Block 2 variants (ids shared with Block 1 wherever the exercise is the same) ---------- */
+// triceps
+V('tri_cg_smith', 'Close-grip Smith press', 5, 0.05, false, 120, '2 min', { note: 'Hands just inside shoulder width; elbows tucked' });
+V('tri_dip', 'Dip machine', 5, 0.05, false, 120, '2 min', { note: 'Upright torso to bias triceps' });
+V('tri_cg_bench', 'Close-grip bench press', 5, 0.05, false, 120, '2 min');
+V('tri_sa_oh', 'Single-arm cable overhead extension', 2.5, 0.05, false, 75, '75 s', { note: 'Lengthened position; per-arm weight' });
+V('tri_db_oh', 'Seated DB overhead extension', 5, 0.05, false, 90, '90 s', { note: 'Lengthened position' });
+V('tri_jm', 'Smith machine JM press', 5, 0.05, false, 120, '2 min', { note: 'Lower toward the upper chest/chin, elbows forward' });
+V('tri_skull_bh', 'Behind-head EZ-bar skullcrusher', 5, 0.05, false, 120, '2 min', { note: 'Lower behind the head for the long-head stretch' });
+V('tri_rope', 'Rope triceps pushdown', 5, 0.05, false, 75, '75 s', { note: 'Spread the rope at lockout' });
+V('tri_vbar', 'V-bar or straight-bar pushdown', 5, 0.05, false, 75, '75 s');
+V('tri_mach_ext', 'Machine triceps extension', 5, 0.05, false, 90, '90 s');
+// biceps / brachialis
+V('curl_inc_db', 'Incline dumbbell curl', 5, 0.05, false, 90, '90 s', { note: 'Lengthened position; per-dumbbell weight' });
+V('curl_cable_bb', 'Behind-the-back cable curl', 2.5, 0.05, false, 75, '75 s', { note: 'Lengthened position' });
+V('curl_cable', 'Cable curl', 5, 0.05, false, 90, '90 s');
+V('hammer_rope', 'Rope hammer curl', 5, 0.05, false, 90, '90 s', { note: 'Brachialis and brachioradialis: arm width' });
+V('hammer_db', 'DB hammer curl', 5, 0.05, false, 90, '90 s', { note: 'Per-dumbbell weight' });
+V('hammer_cable', 'Cable rope hammer curl, seated', 5, 0.05, false, 90, '90 s');
+V('hammer_cross', 'Cross-body hammer curl', 5, 0.05, false, 75, '75 s', { note: 'Per-dumbbell weight' });
+V('curl_rev_ez', 'Reverse EZ-bar curl', 5, 0.05, false, 75, '75 s', { note: 'Overhand grip: brachialis and forearms' });
+V('curl_rev_cable', 'Reverse cable curl', 2.5, 0.05, false, 75, '75 s');
+// legs
+V('lp_quad', 'Leg press, quad-biased stance', 10, 0.1, true, 120, '2 min', { note: 'Feet lower and narrower on the platform' });
+V('belt_squat', 'Belt squat', 10, 0.1, true, 120, '2 min');
+V('backext45', '45° back extension', 5, 0.1, false, 90, '90 s', { note: 'Round slightly and drive with the glutes and hamstrings' });
+
 /* ---------- slots (the approved program) ---------- */
 function slot(id, def, sets, lo, hi, note, alts, opts) {
   opts = opts || {};
@@ -276,6 +305,61 @@ const DAYS = [
 const SLOT = {}; const SLOT_DAY = {}; const DAYOF = {};
 DAYS.forEach((d, di) => { DAYOF[d.id] = di; d.slots.forEach((s) => { SLOT[s.id] = s; SLOT_DAY[s.id] = di; }); });
 
+/* ---------- Winter Arc · Block 2: 3×/wk arms-first + legs specialization ---------- */
+const DAYS_B2 = [
+  { id: 'mon', short: 'Mon', title: 'Monday · Arms Priority (Stretch) + Chest Maintenance', slots: [
+    slot('b2-mon-tri-oh', 'tri_cable_oh', 3, 8, 12, 'Long-head stretch: elbows up, full stretch overhead, 2–3 s lowering', ['tri_ez_lying', 'tri_db_oh', 'tri_sa_oh'], { nameOv: 'Overhead cable triceps extension', restOv: [90, '90 s'] }),
+    slot('b2-mon-tri-cg', 'tri_cg_smith', 3, 8, 12, 'Heavy triceps press; controlled lowering, no bounce', ['tri_dip', 'tri_cg_bench', 'tri_mach_ext']),
+    slot('b2-mon-curl-inc', 'curl_inc', 3, 8, 12, 'Lengthened biceps: arms hang behind the body, full stretch, 2–3 s lowering', ['curl_bay', 'curl_preach', 'curl_ez'], { nameOv: 'Incline dumbbell curl', restOv: [90, '90 s'] }),
+    slot('b2-mon-hammer', 'hammer_rope', 3, 10, 15, 'Brachialis and width: neutral grip, squeeze, no swinging', ['hammer_db', 'hammer_cable', 'hammer_cross']),
+    slot('b2-mon-chest', 'inc_db', 3, 8, 12, 'Chest maintenance: leave 2+ reps in reserve', ['inc_pl', 'inc_low_db', 'flat_db'], { nameOv: 'Incline dumbbell press' }),
+    slot('b2-mon-lat', 'lat_cable', 3, 12, 15, 'Side delts: lead with the elbow, pause at the top', ['lean_away', 'lat_mach', 'lat_db'], { restOv: [75, '60–75 s'] }),
+  ] },
+  { id: 'tue', short: 'Tue', title: 'Tuesday · Legs (Quad Hypertrophy)', slots: [
+    slot('b2-tue-hack', 'hack', 4, 8, 12, 'Deep and controlled, 2–3 s lowering; week 5 floor 1 RIR', ALT_HACK, { restOv: [150, '2–2.5 min'] }),
+    slot('b2-tue-lp', 'lp_quad', 4, 10, 15, 'Feet lower and narrower, full depth; week 5 floor 1 RIR', ['legpress', 'hack', 'squat_pend'], { noSeed: true }),
+    slot('b2-tue-ext', 'legext', 4, 12, 15, 'Pause 1 s at the top, slow lowering', ['legext_single', 'legpress', 'hack']),
+    slot('b2-tue-curl', 'lc', 4, 10, 15, 'Hips stay pinned, full stretch', ALT_LC, { nameOv: 'Seated or lying leg curl' }),
+    slot('b2-tue-calf', 'calf_stand', 3, 10, 15, 'Pause at the bottom stretch, full squeeze at the top', ALT_CALF, { restOv: [75, '75 s'] }),
+  ] },
+  { id: 'wed', short: 'Wed', title: 'Wednesday · Arms Priority (Mid-Range / Pump) + Back & Delts Maintenance', slots: [
+    slot('b2-wed-preach', 'curl_preach', 3, 8, 12, 'Mid-range: upper arms pinned on the pad, no bouncing', ['curl_ez', 'curl_cable', 'hammer_rope'], { nameOv: 'EZ-bar or machine preacher curl', restOv: [90, '90 s'] }),
+    slot('b2-wed-curl-bb', 'curl_cable_bb', 3, 10, 15, 'Lengthened biceps: step forward of the cable, full stretch behind', ['curl_bay', 'curl_inc_db', 'curl_cable']),
+    slot('b2-wed-push', 'tri_pushdown', 3, 10, 15, 'V-bar or straight bar; elbows pinned, full lockout', ['tri_vbar', 'tri_rope', 'tri_mach_ext'], { nameOv: 'Cable triceps pushdown (V-bar or straight bar)', restOv: [75, '75 s'] }),
+    slot('b2-wed-tri-sa', 'tri_sa_oh', 3, 10, 15, 'Long-head stretch, one arm at a time', ['tri_cable_oh', 'tri_db_oh', 'tri_ez_lying']),
+    slot('b2-wed-row', 'row_plcs', 3, 8, 12, 'Back maintenance: chest on the pad, pull to the hip', ['row_dbcs', 'row_tbar', 'row_cable'], { nameOv: 'Plate-loaded chest-supported row' }),
+    slot('b2-wed-pull', 'pd_neutral', 3, 8, 12, 'Back maintenance: full stretch at the top', ['pulldown', 'pd_pl', 'pd_single'], { nameOv: 'Neutral-grip lat pulldown', restOv: [120, '90 s–2 min'] }),
+    slot('b2-wed-lean', 'lean_away', 2, 12, 15, 'Catch the stretch at the bottom', ['lat_cable', 'lat_mach', 'lat_db'], { nameOv: 'Lean-away cable lateral raise', restOv: [60, '60 s'] }),
+    slot('b2-wed-face', 'face', 2, 12, 15, 'Rear delts and shoulder health: pull to the face, turn the hands out', ALT_REAR, { nameOv: 'Face pulls', restOv: [60, '60 s'] }),
+  ] },
+  { id: 'thu', short: 'Thu', title: 'Thursday · Legs (Posterior + Quad Volume)', slots: [
+    slot('b2-thu-rdl', 'rdl_bb', 3, 8, 12, 'Hypertrophy RDL: hips back, hamstring stretch, 2–3 s lowering; week 5 floor 1 RIR', ['rdl_db', 'rdl_smith', 'pullthru'], { nameOv: 'Romanian deadlift (barbell or DB)', restOv: [150, '2–2.5 min'] }),
+    slot('b2-thu-curl', 'lc_seated', 3, 10, 15, 'Full stretch at the top, squeeze at the bottom', ['lc_lying', 'lc_single', 'lc']),
+    slot('b2-thu-lp', 'legpress', 3, 10, 15, 'Quad volume; week 5 floor 1 RIR', ['belt_squat', 'hack', 'squat_pend'], { nameOv: 'Leg press or belt / hack squat' }),
+    slot('b2-thu-ext', 'legext', 3, 12, 15, 'Pause at the top, slow lowering', ['legext_single', 'legpress', 'hack']),
+    slot('b2-thu-hip', 'hip_mach', 4, 10, 15, 'Glutes and posterior: pause and squeeze at lockout', ['hip_smith', 'backext45', 'hip_bb'], { nameOv: 'Machine hip thrust or 45° back extension', restOv: [90, '90 s'] }),
+    slot('b2-thu-calf', 'calf_ss', 3, 10, 15, 'Pause at the bottom stretch', ALT_CALF, { nameOv: 'Seated or standing calf raise', restOv: [75, '75 s'] }),
+  ] },
+  { id: 'fri', short: 'Fri', title: 'Friday · Arms Priority (Heavy / Peak) + Chest / OHP / Back Maintenance', slots: [
+    slot('b2-fri-jm', 'tri_jm', 3, 8, 12, 'Heavy triceps; controlled lowering, elbows track forward', ['tri_skull_bh', 'tri_cg_smith', 'tri_ez_lying'], { nameOv: 'Smith JM press or behind-head EZ skullcrusher' }),
+    slot('b2-fri-rope', 'tri_rope', 3, 12, 15, 'Spread the rope and lock out hard', ['tri_pushdown', 'tri_vbar', 'tri_mach_ext'], { restOv: [75, '75 s'] }),
+    slot('b2-fri-curl', 'curl_ez', 3, 8, 12, 'Heavy curl: strict, no hip swing', ['curl_cable', 'curl_preach', 'curl_inc_db'], { nameOv: 'EZ-bar or cable curl', restOv: [90, '90 s'] }),
+    slot('b2-fri-rev', 'curl_rev_ez', 3, 10, 15, 'Brachialis and forearms: overhand grip, controlled', ['hammer_cross', 'curl_rev_cable', 'hammer_rope'], { nameOv: 'Reverse EZ-bar curl or cross-body hammer curl' }),
+    slot('b2-fri-chest', 'chest_pl', 3, 8, 12, 'Chest maintenance: leave 2+ reps in reserve', ['flat_db', 'inc_pl', 'pec_deck'], { nameOv: 'Machine chest press' }),
+    slot('b2-fri-ohp', 'ohp', 3, 8, 10, 'Hypertrophy range; week 5 floor 1 RIR', ALT_PRESS, { restOv: [120, '2 min'] }),
+    slot('b2-fri-row', 'row_plcs', 3, 8, 12, 'Back maintenance: pull to the hip, squeeze', ['row_pl', 'row_cable', 'row_dbcs'], { nameOv: 'Plate-loaded or cable row', restOv: [120, '90 s–2 min'] }),
+  ] },
+];
+const SLOT_BLOCK = {}; const DAY_OF_SLOT = {};
+DAYS.forEach((d) => d.slots.forEach((sl) => { SLOT_BLOCK[sl.id] = 'b1'; DAY_OF_SLOT[sl.id] = d; }));
+DAYS_B2.forEach((d, di) => d.slots.forEach((sl) => { if (SLOT[sl.id]) throw new Error('dup slot ' + sl.id); SLOT[sl.id] = sl; SLOT_DAY[sl.id] = di; SLOT_BLOCK[sl.id] = 'b2'; DAY_OF_SLOT[sl.id] = d; }));
+const BLOCKS = {
+  b2: { id: 'b2', name: 'Winter Arc · Block 2', short: 'Winter Arc · Block 2 (Arms & Legs)', prefix: 'b2-' },
+  b1: { id: 'b1', name: 'Mass Block 1', short: 'Mass Block 1', prefix: '' },
+};
+const DEFAULT_BLOCK = 'b2';
+function daysFor(b) { return b === 'b1' ? DAYS : DAYS_B2; }
+
 const KEY_LIFTS = [
   { label: 'Overhead press', vids: ['ohp'] },
   { label: 'Incline DB press', vids: ['inc_db'] },
@@ -284,10 +368,18 @@ const KEY_LIFTS = [
   { label: 'RDL', vids: ['rdl_bb'] },
 ];
 
+const KEY_LIFTS_B2 = [
+  { label: 'Incline dumbbell curl', vids: ['curl_inc', 'curl_inc_db'] },
+  { label: 'Overhead cable triceps extension', vids: ['tri_cable_oh'] },
+  { label: 'Hack squat', vids: ['hack'] },
+  { label: 'Leg press', vids: ['lp_quad', 'legpress'] },
+  { label: 'Overhead press', vids: ['ohp'] },
+];
+
 /* ---------- state ---------- */
 function startDay() { const g = new Date().getDay(); return g >= 1 && g <= 5 ? g - 1 : 0; }
 function defaultState() {
-  return { v: 2, tab: 'train', week: 1, dayIdx: startDay(), hist: '', ciWeek: 1,
+  return { v: 3, tab: 'train', block: DEFAULT_BLOCK, views: {}, week: 1, dayIdx: startDay(), hist: '', ciWeek: 1,
     logs: {}, sess: {}, swaps: {}, customs: {}, checkins: {},
     prefs: { awake: true, sound: true, tipHidden: false }, timer: null };
 }
@@ -305,6 +397,16 @@ function loadState() {
         Object.keys(d).forEach((k) => { if (p[k] !== undefined && p[k] !== null) d[k] = p[k]; });
         d.prefs = Object.assign({ awake: true, sound: true, tipHidden: false }, p.prefs || {});
         d.timer = p.timer || null;
+        // Block 1 data had no block field: keep its week/day/check-in week as the Block 1 view, open on Block 2.
+        if (p.block !== 'b1' && p.block !== 'b2') {
+          d.block = DEFAULT_BLOCK;
+          d.views = Object.assign({}, d.views, { b1: { week: p.week || 1, dayIdx: p.dayIdx || 0, ciWeek: p.ciWeek || 1 } });
+          const v2 = d.views.b2 || { week: 1, dayIdx: startDay(), ciWeek: 1 };
+          d.week = v2.week; d.dayIdx = v2.dayIdx; d.ciWeek = v2.ciWeek;
+        }
+        if (!d.views || typeof d.views !== 'object') d.views = {};
+        if (!(d.dayIdx >= 0 && d.dayIdx <= 4)) d.dayIdx = 0;
+        if (!(d.week >= 1 && d.week <= 6)) d.week = 1;
         S = d;
       }
     }
@@ -329,7 +431,26 @@ function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 function num(s) { if (s === undefined || s === null || String(s).trim() === '') return NaN; return parseFloat(s); }
 function fmt(n) { return Number.isInteger(n) ? String(n) : n.toFixed(1); }
 function roundTo(n) { return Math.round(n / 2.5) * 2.5; }
-function sessKey(week, dayId) { return week + '|' + dayId; }
+function sessKeyB(block, week, dayId) { return (block === 'b2' ? 'b2-' : '') + week + '|' + dayId; }
+function sessKey(week, dayId) { return sessKeyB(S.block === 'b2' ? 'b2' : 'b1', week, dayId); }
+function parseSk(sk) {
+  let block = 'b1', rest = String(sk);
+  if (rest.indexOf('b2-') === 0) { block = 'b2'; rest = rest.slice(3); }
+  const parts = rest.split('|');
+  return { block, week: parseInt(parts[0], 10), dayId: parts[1] };
+}
+function curDays() { return daysFor(S.block === 'b2' ? 'b2' : 'b1'); }
+function ciKey(week) { return (S.block === 'b2' ? 'b2-' : '') + week; }
+function switchBlock(b) {
+  if (b !== 'b1' && b !== 'b2') return;
+  const cur = S.block === 'b2' ? 'b2' : 'b1';
+  if (b === cur) return;
+  S.views = S.views || {};
+  S.views[cur] = { week: S.week, dayIdx: S.dayIdx, ciWeek: S.ciWeek };
+  const v = S.views[b] || { week: 1, dayIdx: startDay(), ciWeek: 1 };
+  S.week = v.week >= 1 && v.week <= 6 ? v.week : 1; S.dayIdx = v.dayIdx >= 0 && v.dayIdx <= 4 ? v.dayIdx : 0; S.ciWeek = v.ciWeek >= 1 && v.ciWeek <= 6 ? v.ciWeek : 1;
+  S.block = b; sheet = null;
+}
 function getVar(vid) { return VAR[vid] || (S.customs && S.customs[vid]) || null; }
 
 function effVariant(slotDef, sk) {
@@ -352,7 +473,15 @@ function specFor(slotDef, vid) {
     restSec, restLabel, note: isDef ? slotDef.note : (v.note || ''), seed: custom || slotDef.noSeed ? '' : v.seed };
 }
 function setsFor(sp, week) { return week === 6 ? Math.ceil(sp.sets / 2) : sp.sets; }
-function rirLabel(sp, week) { if (week === 5) return sp.heavy ? '~1 (floor)' : '0–1'; return RIR_LABEL[week - 1]; }
+const RIR_LABEL_B2 = ['3', '2', '1', '1', '0–1', '3–4'];
+const RIR_MAX_B2 = [3, 2, 1, 1, 1, 4];
+function blockOfSlot(slotId) { return SLOT_BLOCK[slotId] || 'b1'; }
+function rirLabel(sp, week) {
+  const b2 = blockOfSlot(sp.slotId) === 'b2';
+  if (week === 5) return sp.heavy ? '~1 (floor)' : '0–1';
+  if (week === 6) return '3–4';
+  return (b2 ? RIR_LABEL_B2 : RIR_LABEL)[week - 1];
+}
 function getSets(sk, slotId, vid) {
   const a = S.logs[sk] && S.logs[sk][slotId] && S.logs[sk][slotId][vid];
   return a || [];
@@ -382,16 +511,16 @@ function summarize(ds, sp, week) {
   const below = ds.some((x) => x.r < sp.lo);
   const rirs = ds.filter((x) => x.rir !== null).map((x) => x.rir);
   const avg = rirs.length ? rirs.reduce((a, b) => a + b, 0) / rirs.length : null;
-  const target = RIR_MAX[week - 1];
+  const target = (blockOfSlot(sp.slotId) === 'b2' ? RIR_MAX_B2 : RIR_MAX)[week - 1];
   const grind = avg !== null && avg <= target - 2;
   return { allTop, below, avg, grind, count: ds.length, presc, target };
 }
 // earlier weeks of the SAME slot logged with the SAME exercise variant (never another variant's numbers)
 function prevSessions(slotDef, vid, week) {
-  const day = DAYS[SLOT_DAY[slotDef.id]];
+  const day = DAY_OF_SLOT[slotDef.id]; const blk = blockOfSlot(slotDef.id);
   const out = [];
   for (let w = week - 1; w >= 1 && out.length < 2; w--) {
-    const sets = getSets(sessKey(w, day.id), slotDef.id, vid);
+    const sets = getSets(sessKeyB(blk, w, day.id), slotDef.id, vid);
     if (parsed(sets).length > 0) out.push({ week: w, sets });
   }
   return out;
@@ -436,25 +565,26 @@ function suggest(sp, week, prev) {
 function historyFor(vid) {
   const out = [];
   for (const sk of Object.keys(S.logs)) {
-    const parts = sk.split('|');
-    const wk = parseInt(parts[0], 10); const di = DAYOF[parts[1]];
+    const pk = parseSk(sk);
+    const wk = pk.week; const di = DAYOF[pk.dayId];
     if (isNaN(wk) || di === undefined) continue;
     for (const slotId of Object.keys(S.logs[sk])) {
       const sets = S.logs[sk][slotId] && S.logs[sk][slotId][vid];
       if (!sets) continue;
       const ds = parsed(sets); if (!ds.length) continue;
-      out.push({ order: wk * 10 + di, week: wk, day: DAYS[di].short, sk, slotId, top: topOf(ds), n: ds.length,
+      out.push({ order: (pk.block === 'b2' ? 1000 : 0) + wk * 10 + di, block: pk.block, week: wk, day: DAYS[di].short, sk, slotId, top: topOf(ds), n: ds.length,
         rirs: ds.filter((x) => x.rir !== null).map((x) => String(x.rir)).join('/') });
     }
   }
   return out.sort((a, b) => a.order - b.order);
 }
+function sessLabel(e) { return (e.block === 'b2' ? 'Winter Arc ' : 'Block 1 ') + e.day + ' Wk ' + e.week; }
 function lastElsewhere(vid, week, dayIdx) {
-  const cur = week * 10 + dayIdx;
+  const cur = (S.block === 'b2' ? 1000 : 0) + week * 10 + dayIdx;
   const h = historyFor(vid).filter((e) => e.order < cur);
-  if (!h.length) return null;
-  const e = h[h.length - 1];
-  return e.day + ' Wk ' + e.week + ': ' + fmtSets(parsed(getSets(e.sk, e.slotId, vid)));
+  const e = h.length ? h[h.length - 1] : historyFor(vid).filter((x) => x.order !== cur).pop();
+  if (!e) return null;
+  return sessLabel(e) + ': ' + fmtSets(parsed(getSets(e.sk, e.slotId, vid)));
 }
 function variantsWithLogs() {
   const seen = {}; const out = [];
@@ -468,18 +598,18 @@ function variantsWithLogs() {
 
 /* ---------- export / import ---------- */
 function exportJSON() {
-  return JSON.stringify({ app: 'coach-mass-block-1', version: 2, exportedAt: new Date().toISOString(),
+  return JSON.stringify({ app: 'coach-mass-block-1', version: 3, exportedAt: new Date().toISOString(), block: S.block === 'b2' ? 'b2' : 'b1',
     logs: S.logs, sess: S.sess, swaps: S.swaps, customs: S.customs, checkins: S.checkins }, null, 1);
 }
 function exportCSV() {
-  const lines = ['week,day,slot,exercise,set,weight_lb,reps,rir'];
-  for (let wk = 1; wk <= 6; wk++) for (const d of DAYS) {
-    const sess = S.logs[sessKey(wk, d.id)]; if (!sess) continue;
+  const lines = ['block,week,day,slot,exercise,set,weight_lb,reps,rir'];
+  for (const blk of ['b1', 'b2']) for (let wk = 1; wk <= 6; wk++) for (const d of daysFor(blk)) {
+    const sess = S.logs[sessKeyB(blk, wk, d.id)]; if (!sess) continue;
     for (const sl of d.slots) {
       const byVar = sess[sl.id]; if (!byVar) continue;
       Object.keys(byVar).forEach((vid) => {
         const v = getVar(vid); const name = v ? v.name : vid;
-        byVar[vid].forEach((s, i) => { if (s.done) lines.push([wk, d.short, sl.id, '"' + name.replace(/"/g, '""') + '"', i + 1, s.w || '', s.r || '', s.rir || ''].join(',')); });
+        byVar[vid].forEach((s, i) => { if (s.done) lines.push([blk === 'b2' ? 'Winter Arc Block 2' : 'Mass Block 1', wk, d.short, sl.id, '"' + name.replace(/"/g, '""') + '"', i + 1, s.w || '', s.r || '', s.rir || ''].join(',')); });
       });
     }
   }
@@ -515,7 +645,7 @@ function importData(text) {
 }
 
 /* expose for tests */
-const api = { DAYS, VAR, SLOT, specFor, suggest, prevSessions, summarize, setsFor, rirLabel, parsed, historyFor, exportJSON, exportCSV, importData, effVariant, KEY,
+const api = { DAYS, DAYS_B2, VAR, SLOT, SLOT_BLOCK, sessKeyB, parseSk, switchBlock, specFor, suggest, prevSessions, summarize, setsFor, rirLabel, parsed, historyFor, exportJSON, exportCSV, importData, effVariant, KEY,
   getState: () => S, setState: (s) => { S = s; }, roundTo, fmt };
 if (typeof window === 'undefined' || typeof document === 'undefined') {
   if (typeof module !== 'undefined') module.exports = api;
@@ -610,7 +740,7 @@ function weekPills(cur, act) {
 }
 function dayPills(cur) {
   let h = '<div class="seg">';
-  DAYS.forEach((d, i) => { h += '<button class="segb' + (i === cur ? ' on' : '') + '" data-act="day" data-v="' + i + '">' + d.short + '</button>'; });
+  curDays().forEach((d, i) => { h += '<button class="segb' + (i === cur ? ' on' : '') + '" data-act="day" data-v="' + i + '">' + d.short + '</button>'; });
   return h + '</div>';
 }
 function rowHTML(sp, vid, i, r) {
@@ -624,7 +754,7 @@ function rowHTML(sp, vid, i, r) {
     '</div>';
 }
 function renderTrain() {
-  const day = DAYS[S.dayIdx]; const week = S.week; const sk = sessKey(week, day.id);
+  const day = curDays()[S.dayIdx] || curDays()[0]; const week = S.week; const sk = sessKey(week, day.id);
   let doneCount = 0, total = 0, cards = '';
   day.slots.forEach((sl) => {
     const vid = effVariant(sl, sk); const sp = specFor(sl, vid);
@@ -635,7 +765,7 @@ function renderTrain() {
     if (prev.length > 0) last = 'Last (Wk ' + prev[0].week + '): ' + fmtSets(parsed(prev[0].sets));
     else {
       const other = lastElsewhere(vid, week, S.dayIdx);
-      if (other) last = 'Last logged on another day (' + other + '). Different slot, so no auto-suggestion yet.';
+      if (other) last = 'Last logged elsewhere (' + other + '). Different slot or block, so no auto-suggestion yet; use it as your starting point.';
       else if (sp.seed) last = 'Before this block: ' + sp.seed + ' (from your intake). No auto-suggestion yet.';
       else if (!sp.isDef) last = 'New exercise for this slot, so it starts its own history. Nothing carries over from ' + (VAR[sl.def] ? VAR[sl.def].name : 'the default') + '. Find a load that leaves the target reps in reserve.';
       else last = 'No history for this lift yet. Find a load that leaves the target reps in reserve.';
@@ -658,10 +788,11 @@ function renderTrain() {
       '<button class="btn small" data-act="addset" data-slot="' + sl.id + '" data-var="' + esc(vid) + '">Add set</button>' +
       '</section>';
   });
-  const target = week === 6 ? 'Deload: about half the sets, 3–4 RIR, no grinding' : week === 5 ? 'Target: compounds ~1 RIR (floor), isolation 0–1' : 'Target ' + RIR_LABEL[week - 1] + ' RIR';
+  const b2 = S.block === 'b2';
+  const target = week === 6 ? 'Deload: about half the sets, 3–4 RIR, no grinding' : week === 5 ? (b2 ? 'Target: arms and isolation 0–1, heavy leg compounds and OHP ~1 (floor)' : 'Target: compounds ~1 RIR (floor), isolation 0–1') : 'Target ' + (b2 ? RIR_LABEL_B2 : RIR_LABEL)[week - 1] + ' RIR';
   const standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
   const tip = (!standalone && !S.prefs.tipHidden) ? '<div class="tip">Tip: tap Share, then Add to Home Screen, and log from that icon. Safari and the Home Screen icon keep separate storage. <button class="link" data-act="hidetip">Hide</button></div>' : '';
-  return tip + weekPills(week, 'week') + dayPills(S.dayIdx) +
+  return tip + blockSwitcher() + weekPills(week, 'week') + dayPills(S.dayIdx) +
     '<div class="sum"><b>' + esc(day.title) + '</b> · Week ' + week + ' · ' + esc(target) + ' · ' + doneCount + ' of ' + total + ' sets done</div>' +
     '<div class="toggles"><button class="tog' + (S.prefs.awake ? ' on' : '') + '" data-act="awake">Keep screen on</button><button class="tog' + (S.prefs.sound ? ' on' : '') + '" data-act="sound">Chime</button></div>' + cards;
 }
@@ -691,29 +822,29 @@ function renderHistory() {
   const h = historyFor(sel);
   let opts = ''; vids.forEach((v) => { opts += '<option value="' + esc(v) + '"' + (v === sel ? ' selected' : '') + '>' + esc(getVar(v).name) + '</option>'; });
   let table = '<div class="tw"><table><thead><tr><th>Session</th><th>Top set</th><th>Sets</th><th>RIR</th></tr></thead><tbody>';
-  h.forEach((e) => { table += '<tr><td>W' + e.week + ' ' + e.day + '</td><td>' + fmt(e.top.w) + ' × ' + e.top.r + '</td><td>' + e.n + '</td><td>' + (e.rirs || '–') + '</td></tr>'; });
+  h.forEach((e) => { table += '<tr><td>' + (e.block === 'b2' ? 'Arc ' : 'B1 ') + 'W' + e.week + ' ' + e.day + '</td><td>' + fmt(e.top.w) + ' × ' + e.top.r + '</td><td>' + e.n + '</td><td>' + (e.rirs || '–') + '</td></tr>'; });
   table += '</tbody></table></div>';
   return '<h2>Top set by exercise</h2><select class="sel" data-f="hist">' + opts + '</select>' +
-    (h.length > 1 ? '<div class="chart">' + chartSVG(h.map((e) => ({ v: e.top.w, l: 'W' + e.week + ' ' + e.day }))) + '</div>' : '') + table;
+    (h.length > 1 ? '<div class="chart">' + chartSVG(h.map((e) => ({ v: e.top.w, l: (e.block === 'b2' ? 'Arc ' : 'B1 ') + 'W' + e.week + ' ' + e.day }))) + '</div>' : '') + table;
 }
 
 /* ----- render: Check-in ----- */
 function renderCheckin() {
-  const w = S.ciWeek; const c = S.checkins[String(w)] || {};
+  const w = S.ciWeek; const b2 = S.block === 'b2'; const c = S.checkins[ciKey(w)] || {};
   function field(label, k, mode) { return '<label class="fld"><span>' + label + '</span><input class="in wide" data-ci="' + k + '" type="text" inputmode="' + mode + '" autocomplete="off" value="' + esc(c[k] || '') + '"></label>'; }
-  let h = '<h2>Weekly check-in</h2>' + weekPills(w, 'ciweek') +
+  let h = '<h2>Weekly check-in · ' + esc(b2 ? BLOCKS.b2.name : BLOCKS.b1.name) + '</h2>' + weekPills(w, 'ciweek') +
     field('Bodyweight, weekly average (lb)', 'bw', 'decimal') + field('Arm, flexed (in)', 'arm', 'decimal') + field('Quad, mid-thigh (in)', 'quad', 'decimal') +
     field('Waist at the navel (in)', 'waist', 'decimal') + field('Sleep, nightly average (hours)', 'sleep', 'decimal') + field('Notes: left shoulder, cramps, dizziness', 'notes', 'text') +
     '<p class="muted">Lean-gain target is about +0.5 to +1.0 lb a week from the weekly average. The adjustment rule is on the Nutrition tab.</p>';
   const top = [];
-  KEY_LIFTS.forEach((k) => {
+  (b2 ? KEY_LIFTS_B2 : KEY_LIFTS).forEach((k) => {
     let best = null;
-    k.vids.forEach((v) => historyFor(v).filter((e) => e.week === w).forEach((e) => { if (!best || e.top.w > best.top.w || (e.top.w === best.top.w && e.top.r > best.top.r)) best = e; }));
+    k.vids.forEach((v) => historyFor(v).filter((e) => e.week === w && e.block === (b2 ? 'b2' : 'b1')).forEach((e) => { if (!best || e.top.w > best.top.w || (e.top.w === best.top.w && e.top.r > best.top.r)) best = e; }));
     if (best) top.push([k.label, fmt(best.top.w) + ' × ' + best.top.r + (best.top.rir !== null ? ' @' + best.top.rir + ' RIR' : '')]);
   });
   if (top.length) h += '<h2>Top sets, week ' + w + '</h2>' + tableHTML(['Lift', 'Best set'], top);
   const rows = [];
-  for (let i = 1; i <= 6; i++) { const x = S.checkins[String(i)]; if (x && (x.bw || x.arm || x.quad || x.waist || x.sleep)) rows.push(['W' + i, x.bw || '–', x.arm || '–', x.quad || '–', x.waist || '–', x.sleep || '–']); }
+  for (let i = 1; i <= 6; i++) { const x = S.checkins[ciKey(i)]; if (x && (x.bw || x.arm || x.quad || x.waist || x.sleep)) rows.push(['W' + i, x.bw || '–', x.arm || '–', x.quad || '–', x.waist || '–', x.sleep || '–']); }
   if (rows.length) h += '<h2>Check-ins so far</h2>' + tableHTML(['Week', 'BW avg', 'Arm', 'Quad', 'Waist', 'Sleep'], rows);
   return h;
 }
@@ -740,11 +871,12 @@ function sectionHTML(s) {
   return (s.heading ? '<h2>' + esc(s.heading) + '</h2>' : '') + (s.caption ? '<p class="muted">' + esc(s.caption) + '</p>' : '') + s.blocks.map(blockHTML).join('');
 }
 function renderProgram() {
-  const C = window.__CONTENT__.program; let h = '';
+  const b2 = S.block === 'b2';
+  const C = b2 ? window.__CONTENT__.program2 : window.__CONTENT__.program; let h = '';
   C.forEach((s) => {
     const isVolume = s.heading === 'Volume and progression';
     if (isVolume) {
-      DAYS.forEach((d) => {
+      curDays().forEach((d) => {
         h += '<h2>' + esc(d.title) + '</h2><div class="tw"><table><tbody>';
         d.slots.forEach((sl) => {
           const sp = specFor(sl, sl.def);
@@ -760,7 +892,7 @@ function renderProgram() {
       h += sectionHTML(cp);
     } else h += sectionHTML(s);
   });
-  return '<h1>Program</h1>' + h;
+  return '<h1>Program</h1>' + blockSwitcher() + h;
 }
 function renderNutrition() { return '<h1>Nutrition</h1>' + window.__CONTENT__.nutrition.map(sectionHTML).join(''); }
 
@@ -782,15 +914,15 @@ function renderData() {
     '<div class="row"><button class="btn primary" data-act="import">Import</button></div>' +
     (dataMsg ? '<p class="muted" id="dmsg">' + esc(dataMsg) + '</p>' : '') +
     '<h3>Erase</h3><button class="btn" data-act="clear">' + (confirmClear ? 'Tap again to erase everything on this device' : 'Erase all logs') + '</button></details>' +
-    '<p class="muted">Coach · Mass Block 1 · app v2</p>';
+    '<p class="muted">Coach · Mass Block 1 + Winter Arc · Block 2 · app v3. Erase clears both blocks.</p>';
 }
 
 /* ----- sheet: swap ----- */
 function renderSheet() {
   const el = $('#sheet'); if (!el) return;
   if (!sheet) { el.className = 'sheet-wrap'; el.innerHTML = ''; return; }
-  const sl = SLOT[sheet.slotId]; const day = DAYS[SLOT_DAY[sl.id]];
-  const sk = sessKey(S.week, day.id); const cur = effVariant(sl, sk);
+  const sl = SLOT[sheet.slotId]; const day = DAY_OF_SLOT[sl.id];
+  const sk = sessKeyB(blockOfSlot(sl.id), S.week, day.id); const cur = effVariant(sl, sk);
   const ids = [sl.def].concat(sl.alts);
   Object.keys(S.customs).forEach((cid) => { if (S.swaps[sl.id] === cid || (S.sess[sk] && S.sess[sk][sl.id] === cid)) { if (ids.indexOf(cid) < 0) ids.push(cid); } });
   let opts = '';
@@ -810,7 +942,7 @@ function renderSheet() {
     '<p class="muted">Custom names use the default exercise’s sets, reps, rest, and +lb step.</p></div>';
 }
 function doSwap(slotId, vid) {
-  const sl = SLOT[slotId]; const day = DAYS[SLOT_DAY[slotId]]; const sk = sessKey(S.week, day.id);
+  const sl = SLOT[slotId]; const day = DAY_OF_SLOT[slotId]; const sk = sessKeyB(blockOfSlot(slotId), S.week, day.id);
   const once = !!($('#once') && $('#once').checked);
   S.sess[sk] = S.sess[sk] || {}; S.sess[sk][slotId] = vid;
   if (!once) { if (vid === sl.def) delete S.swaps[slotId]; else S.swaps[slotId] = vid; }
@@ -819,8 +951,14 @@ function doSwap(slotId, vid) {
 
 /* ----- main render ----- */
 const TABS = [['train', 'Train'], ['history', 'History'], ['checkin', 'Check-in'], ['nutrition', 'Nutrition'], ['program', 'Program'], ['data', 'Data']];
+function blockSwitcher() {
+  const b = S.block === 'b2' ? 'b2' : 'b1';
+  return '<div class="seg blocks" role="tablist" aria-label="Training block">' +
+    ['b2', 'b1'].map((x) => '<button class="segb' + (x === b ? ' on' : '') + '" data-act="block" data-v="' + x + '">' + esc(BLOCKS[x].short) + '</button>').join('') + '</div>';
+}
 function renderAll() {
   const v = $('#view'); if (!v) return;
+  const ht = document.querySelector('header .t span'); if (ht) ht.textContent = '· ' + (S.block === 'b2' ? BLOCKS.b2.name : BLOCKS.b1.name);
   const t = S.tab;
   v.innerHTML = t === 'train' ? renderTrain() : t === 'history' ? renderHistory() : t === 'checkin' ? renderCheckin() : t === 'nutrition' ? renderNutrition() : t === 'program' ? renderProgram() : renderData();
   $('#nav').innerHTML = TABS.map((x) => '<button class="nb' + (x[0] === t ? ' on' : '') + '" data-act="tab" data-v="' + x[0] + '">' + x[1] + '</button>').join('');
@@ -829,7 +967,7 @@ function renderAll() {
 
 /* ----- events ----- */
 function patchSet(slotId, vid, i, patch) {
-  const day = DAYS[SLOT_DAY[slotId]]; const sk = sessKey(S.week, day.id);
+  const day = DAY_OF_SLOT[slotId]; const sk = sessKeyB(blockOfSlot(slotId), S.week, day.id);
   S.logs[sk] = S.logs[sk] || {}; S.logs[sk][slotId] = S.logs[sk][slotId] || {};
   const arr = S.logs[sk][slotId][vid] = S.logs[sk][slotId][vid] || [];
   while (arr.length <= i) arr.push({});
@@ -847,6 +985,7 @@ function onClick(e) {
   const act = b.getAttribute('data-act'); const v = b.getAttribute('data-v');
   unlockAudio();
   switch (act) {
+    case 'block': switchBlock(v); save(); renderAll(); window.scrollTo(0, 0); break;
     case 'tab': S.tab = v; confirmClear = false; save(); renderAll(); window.scrollTo(0, 0); break;
     case 'week': S.week = parseInt(v, 10); save(); renderAll(); break;
     case 'day': S.dayIdx = parseInt(v, 10); save(); renderAll(); break;
@@ -856,12 +995,12 @@ function onClick(e) {
     case 'sound': S.prefs.sound = !S.prefs.sound; save(); renderAll(); break;
     case 'rir': {
       const slotId = b.getAttribute('data-slot'), vid = b.getAttribute('data-var'), i = parseInt(b.getAttribute('data-i'), 10);
-      const day = DAYS[SLOT_DAY[slotId]]; const cur = (getSets(sessKey(S.week, day.id), slotId, vid)[i] || {}).rir || '';
+      const day = DAY_OF_SLOT[slotId]; const cur = (getSets(sessKeyB(blockOfSlot(slotId), S.week, day.id), slotId, vid)[i] || {}).rir || '';
       patchSet(slotId, vid, i, { rir: RIR_CYCLE[(RIR_CYCLE.indexOf(cur) + 1) % RIR_CYCLE.length] }); renderAll(); break;
     }
     case 'done': {
       const slotId = b.getAttribute('data-slot'), vid = b.getAttribute('data-var'), i = parseInt(b.getAttribute('data-i'), 10);
-      const day = DAYS[SLOT_DAY[slotId]]; const sets = getSets(sessKey(S.week, day.id), slotId, vid); const cur = sets[i] || {};
+      const day = DAY_OF_SLOT[slotId]; const sets = getSets(sessKeyB(blockOfSlot(slotId), S.week, day.id), slotId, vid); const cur = sets[i] || {};
       if (cur.done) { patchSet(slotId, vid, i, { done: false }); renderAll(); break; }
       const q = (f) => $('[data-f="' + f + '"][data-slot="' + slotId + '"][data-i="' + i + '"]');
       const w = q('w').value.trim(), r = q('r').value.trim();
@@ -871,7 +1010,7 @@ function onClick(e) {
     }
     case 'addset': {
       const slotId = b.getAttribute('data-slot'), vid = b.getAttribute('data-var');
-      const day = DAYS[SLOT_DAY[slotId]]; const n = Math.max(setsFor(specFor(SLOT[slotId], vid), S.week), getSets(sessKey(S.week, day.id), slotId, vid).length);
+      const day = DAY_OF_SLOT[slotId]; const n = Math.max(setsFor(specFor(SLOT[slotId], vid), S.week), getSets(sessKeyB(blockOfSlot(slotId), S.week, day.id), slotId, vid).length);
       patchSet(slotId, vid, n, {}); renderAll(); break;
     }
     case 'swap': sheet = { slotId: b.getAttribute('data-slot'), once: false }; renderSheet(); break;
@@ -913,7 +1052,7 @@ function onInput(e) {
     const p = {}; p[f] = t.value; patchSet(slotId, vid, i, p); t.classList.add('t'); return;
   }
   const ci = t.getAttribute && t.getAttribute('data-ci');
-  if (ci) { const k = String(S.ciWeek); S.checkins[k] = S.checkins[k] || {}; S.checkins[k][ci] = t.value; save(); }
+  if (ci) { const k = ciKey(S.ciWeek); S.checkins[k] = S.checkins[k] || {}; S.checkins[k][ci] = t.value; save(); }
 }
 function onChange(e) {
   const t = e.target;
